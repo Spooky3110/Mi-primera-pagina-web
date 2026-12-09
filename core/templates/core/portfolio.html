@@ -1,0 +1,33 @@
+{%extends "core/base.html"%}
+
+{%block title%}Portafolio{%endblock%}
+
+{% block background %}{% load static %}{% static 'core/img/portfolio.jpg' %}{%endblock %}
+
+{% block headers %}
+<h1>Portafolio</h1>
+<span class="subheading">Mis proyectos</span>
+{% endblock %}
+
+{% block content %}
+<div class="row project">  	
+	      	<div class="col-lg-3 col-md-4 offset-lg-1">
+			      <img class="img-fluid" src="{% static 'core/img/images2.jpg' %}" alt="">
+	      	</div>
+	        <div class="col-lg-7 col-md-8">
+	      		<h2 class="section-heading title">Segundo proyecto</h2>   
+	          <p>Aplicación de consola en Python para gestionar un catálogo de videojuegos: permite crear, listar, agregar, modificar, borrar y buscar juegos, usando SQLite como base de datos.</p>
+	          <p><a href="https://github.com/Spooky3110/juegos">Más información</a></p>
+	      	</div>
+	      </div>
+	      <!-- Proyecto -->
+	      <div class="row project">  	
+	      	<div class="col-lg-3 col-md-4 offset-lg-1">
+			      <img class="img-fluid" src="{% static 'core/img/images.jpg' %}" alt="">
+	      	</div>
+	        <div class="col-lg-7 col-md-8">
+	      		<h2 class="section-heading title">Primer proyecto</h2>   
+	          <p>API de Productos API REST hecha con FastAPI + SQLAlchemy + SQLite para gestionar productos </p>
+	          <p><a href="https://github.com/Spooky3110/producto">Más información</a></p>
+	      	</div>
+{% endblock %}
